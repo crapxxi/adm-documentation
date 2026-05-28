@@ -221,5 +221,3 @@ adm-home-care/
 - `docker compose -f docker-compose.prod.yml up -d --build`
 
 ---
-
-*Backend — [@crapxxi](https://github.com/crapxxi) · Frontend — [@ajsana](https://github.com/ajsana)*
